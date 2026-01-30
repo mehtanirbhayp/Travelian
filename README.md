@@ -141,12 +141,12 @@ If you have a MongoDB Atlas account, you can:
 
 Our project architecture has evolved through multiple versions:
 
-### Hackathon Implementation (v0.1)
+### Implementation (v0.1)
 ![Architecture v0.1](Architecture_of_travel_planner_v0.1.png)
 *Enhanced architecture implemented during the hackathon with improved agent communication*
 
 
-### Future Vision (v2) - Beyond Hackathon Scope
+### Future Vision (v2) - Beyond Scope
 ![Architecture v2](Architecture_of_travel_planner_v2.png)
 *Planned future architecture with expanded capabilities and integrations*
 
@@ -193,18 +193,6 @@ Our project architecture has evolved through multiple versions:
 
 The application follows a modern full-stack architecture where the React frontend communicates with the FastAPI backend through REST APIs. The backend orchestrates multiple AI agents that work collaboratively to create comprehensive travel itineraries tailored to user preferences.
 
-## 👥 Team Members
-
-This project was created by TechMatrix Solvers for IIITDMJ HackByte3.0 (April 4-6, 2024):
-
-- **Team Leader**: Pratik Kumar (Linkedin: https://www.linkedin.com/in/pratik-kumar-198172186?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
-)
-Ankit Ray (Linkedin: https://www.linkedin.com/in/ankit-ray-9a40b3317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app )
-
-Naman Jain (Linkedin: https://www.linkedin.com/in/naman-jain-75263a326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-
-Vidhi Agarwal (Linkedin: https://www.linkedin.com/in/vidhi-agarwal-3b8b95328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-
 ## 🛠️ Technology Stack
 
 ### Frontend
@@ -229,42 +217,9 @@ Vidhi Agarwal (Linkedin: https://www.linkedin.com/in/vidhi-agarwal-3b8b95328?utm
 - **OpenAI**: For vector embeddings
 - **Tailvy API**: For enhanced travel planning
 
-## 🚀 Future Endeavours
-
-Explore our comprehensive vision for integrating Travelian India into the Samsung ecosystem:
-
-**[📖 Read Future Endeavours Document](FUTURE_ENDEAVOURS.md)**
-
-### Key Highlights:
-- **Samsung Pay Integration** 💳 - Direct travel bookings and expense tracking
-- **Samsung Calendar Sync** 📅 - Automatic itinerary import with smart reminders
-- **Samsung Pass Integration** 🔐 - Secure storage of travel documents
-- **Galaxy Watch Integration** ⌚ - Real-time travel updates on wearables
-- **Bixby Voice Commands** 🤖 - Voice-activated travel planning
-- **SmartThings Integration** 📺 - Smart home travel experience
 
 *Vision: Empowering every Indian traveler with intelligent, connected, and personalized travel experiences through the Samsung ecosystem.*
 
-## 📹 Submissions
-
-### Samsung PRISM GenAI Hackathon 2025
-
-**Team**: BitWizards  
-**Project**: Travelian India v2.0 - AI-Powered Travel Planning Platform  
-**Tag**: `SamsungPRISMGenAIHackathon2025`
-
-#### 📋 Submission Files
-- **Team Information**: [TeamName.md](TeamName.md)
-- **Setup Guide**: [SETUP_GUIDE.md](SETUP_GUIDE.md)
-- **API Documentation**: [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
-- **Future Endeavours**: [FUTURE_ENDEAVOURS.md](FUTURE_ENDEAVOURS.md)
-
-#### 🎥 Demo & Resources
-- **Live Demo**: [GitHub Repository](https://github.com/Prateeeek7/Travelian_BitWizards_GenAI)
-- **Demo Videos & Extra Files**: [Google Drive Folder](https://drive.google.com/drive/folders/13uLGxveZvIy2THDxlXiX7ZMsMXkpDNQ2?usp=sharing)
-- **Documentation**: Complete setup and API documentation included
-- **Architecture**: Modern React + FastAPI with AI integration
-- **Features**: Rich text formatting, interactive maps, budget planning
 
 #### 🏆 Key Achievements
 - ✅ **Modern Architecture**: React 19.1.1 + FastAPI + TypeScript
@@ -275,9 +230,9 @@ Explore our comprehensive vision for integrating Travelian India into the Samsun
 - ✅ **Samsung Vision**: Comprehensive ecosystem integration roadmap
 
 #### 📞 Contact
-**Team Leader**: Pratik Kumar  
-**Email**: pratik2002singh@gmail.com  
-**LinkedIn**: [Pratik Kumar](https://www.linkedin.com/in/pratik-kumar-198172186)
+**Team Leader**: Nirbhay Mehta  
+**Email**: mehtanirbhayp@gmail.com
+
 
 
 
