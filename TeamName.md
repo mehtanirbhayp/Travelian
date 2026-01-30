@@ -1,22 +1,12 @@
-# Team Name: BitWizards
+# Team Name: Kadi-Pakoda
 
-## 🏆 Samsung PRISM GenAI Hackathon 2025 Submission
 
 ### Team Information
 
-**Team Name**: BitWizards  
+**Team Name**: Kadi-Pakoda 
 **Project**: Travelian India - AI-Powered Travel Planning Platform  
-**Hackathon**: Samsung PRISM GenAI Hackathon 2025  
 **Track**: AI-Powered Applications  
 
-### Team Members
-
-| Name | Role | LinkedIn Profile |
-|------|------|------------------|
-| **Pratik Kumar** | Team Leader & Full-Stack Developer | [LinkedIn](https://www.linkedin.com/in/pratik-kumar-198172186?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) |
-| **Ankit Ray** | Backend Developer & AI Integration | [LinkedIn](https://www.linkedin.com/in/ankit-ray-9a40b3317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) |
-| **Naman Jain** | Frontend Developer & UI/UX Designer | [LinkedIn](https://www.linkedin.com/in/naman-jain-75263a326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) |
-| **Vidhi Agarwal** | AI/ML Engineer & Data Analyst | [LinkedIn](https://www.linkedin.com/in/vidhi-agarwal-3b8b95328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) |
 
 ### Project Overview
 
@@ -89,17 +79,6 @@
 - **Loading States**: Elegant loading spinners and progress indicators
 - **Toast Notifications**: User-friendly feedback for all actions
 
-### Future Vision: Samsung Ecosystem Integration
-
-Our comprehensive **Future Endeavours** document outlines the integration of Travelian India into the Samsung ecosystem:
-
-#### 🔮 Proposed Integrations
-- **Samsung Pay Integration**: Direct travel bookings and expense tracking
-- **Samsung Calendar Sync**: Automatic itinerary import with smart reminders
-- **Samsung Pass Integration**: Secure storage of travel documents
-- **Galaxy Watch Integration**: Real-time travel updates on wearables
-- **Bixby Voice Commands**: Voice-activated travel planning
-- **SmartThings Integration**: Smart home travel experience
 
 ### Project Impact
 
@@ -152,26 +131,3 @@ Travelian/
 └── docker-compose.yml         # Docker configuration
 ```
 
-#### 🏷️ Submission Tag
-- **Tag Name**: `SamsungPRISMGenAIHackathon2025`
-- **Repository**: Public GitHub repository
-- **Documentation**: Complete and comprehensive
-
-### Contact Information
-
-**Team Leader**: Pratik Kumar  
-**Email**: pratik2002singh@gmail.com  
-**GitHub**: [Repository Link](https://github.com/SamsungPRISMGenAIHackathon2025/Travelian)  
-
-### Acknowledgments
-
-- **Samsung PRISM GenAI Hackathon 2025** for providing the platform
-- **Google Gemini AI** for powerful language model capabilities
-- **OpenStreetMap** for free mapping services
-- **React and FastAPI communities** for excellent documentation and support
-
----
-
-**Built with ❤️ by BitWizards for Samsung PRISM GenAI Hackathon 2025**
-
-*Travelian India- Empowering Indian travelers with AI-powered planning*
